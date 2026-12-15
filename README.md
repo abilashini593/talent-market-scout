@@ -1,6 +1,6 @@
 # Talent Market Scout Agent
 
-A human-in-the-loop AI agent built with **LangGraph**, **LangChain (Gemini / Llama 3.3 70B)**, **FastAPI**, **React (Vite + Tailwind + Recharts)**, and the **Adzuna Jobs API**. It converts a hiring request into an evidence-backed talent market brief with traceable numbers, confidence tags, compensation benchmarks, and a deterministic hiring outlook.
+A human-in-the-loop AI agent built with **LangGraph**, **LangChain (Gemini)**, **FastAPI**, **React (Vite + Tailwind + Recharts)**, and the **Adzuna Jobs API**. It converts a hiring request into an evidence-backed talent market brief with traceable numbers, confidence tags, compensation benchmarks, and a deterministic hiring outlook.
 
 ## Architecture Overview
 
