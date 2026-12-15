@@ -19,8 +19,8 @@ class Settings(BaseSettings):
     )
 
     gemini_api_key: Optional[str] = None
-    gemini_primary_model: str = "gemini-3.8-flash"
-    gemini_fallback_model: str = "gemini-3.8-flash"
+    gemini_primary_model: str = "gemini-2.5-flash"
+    gemini_fallback_model: str = "gemini-2.5-flash-lite"
 
     adzuna_app_id: Optional[str] = None
     adzuna_app_key: Optional[str] = None
