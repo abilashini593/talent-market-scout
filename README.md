@@ -33,7 +33,7 @@ Copy `.env.example` to `.env` in the repository root and add your keys:
 ```bash
 cd backend
 python -m venv .venv
-# Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\Activate.ps1  |  macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
