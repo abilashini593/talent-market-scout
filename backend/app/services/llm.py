@@ -19,6 +19,8 @@ def get_primary_llm(temperature: float = 0.1) -> ChatGoogleGenerativeAI:
         api_key=settings.gemini_api_key,
         model=settings.gemini_primary_model,
         temperature=temperature,
+        max_retries=1,
+        timeout=30,
     )
 
 
@@ -30,6 +32,8 @@ def get_fallback_llm(temperature: float = 0.1) -> ChatGoogleGenerativeAI:
         api_key=settings.gemini_api_key,
         model=settings.gemini_fallback_model,
         temperature=temperature,
+        max_retries=1,
+        timeout=30,
     )
 
 
