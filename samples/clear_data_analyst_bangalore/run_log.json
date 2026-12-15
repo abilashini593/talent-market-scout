@@ -1,0 +1,167 @@
+{
+  "scenario": "clear_request",
+  "input": {
+    "role": "Data Analyst",
+    "location": "Bangalore"
+  },
+  "paused_for_clarification": false,
+  "questions_asked": [],
+  "answers_given": {},
+  "stats": {
+    "total_relevant_postings": 41,
+    "unique_employers": 36,
+    "top_employers": [
+      {
+        "company": "Target",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "company": "Cisco",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "company": "Eurofins GSC IT DC",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "company": "Euromonitor",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "company": "BlackRock",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "company": "Smiths Detection",
+        "count": 1,
+        "share_pct": 2.4
+      },
+      {
+        "company": "India\u2019s first online school",
+        "count": 1,
+        "share_pct": 2.4
+      },
+      {
+        "company": "Gururo",
+        "count": 1,
+        "share_pct": 2.4
+      }
+    ],
+    "top_employer_share": 0.0488,
+    "recency": {
+      "last_24h": 0,
+      "last_7d": 16,
+      "last_30d": 25,
+      "older_than_30d": 0,
+      "unknown": 0
+    },
+    "postings_7d": 16,
+    "recent_7d_share": 0.3902,
+    "top_skills": [
+      {
+        "skill": "Business Intelligence",
+        "count": 6,
+        "share_pct": 14.6
+      },
+      {
+        "skill": "Data Modeling",
+        "count": 4,
+        "share_pct": 9.8
+      },
+      {
+        "skill": "SQL",
+        "count": 3,
+        "share_pct": 7.3
+      },
+      {
+        "skill": "Python",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "skill": "Artificial Intelligence",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "skill": "Data Science",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "skill": "Reporting",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "skill": "Research",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "skill": "Data Management",
+        "count": 2,
+        "share_pct": 4.9
+      },
+      {
+        "skill": "Power Query",
+        "count": 1,
+        "share_pct": 2.4
+      },
+      {
+        "skill": "Power BI",
+        "count": 1,
+        "share_pct": 2.4
+      },
+      {
+        "skill": "DAX",
+        "count": 1,
+        "share_pct": 2.4
+      }
+    ],
+    "top_skill_concentration": 0.1463,
+    "employer_disclosed_salary_count": 0,
+    "predicted_salary_count": 0,
+    "no_salary_count": 37,
+    "excluded_unverifiable_period_count": 4,
+    "excluded_fx_unavailable_count": 0,
+    "disclosure_rate_pct": 0.0,
+    "salary": {
+      "currency": "INR",
+      "period": "annual",
+      "disclosed_count": 0,
+      "min": null,
+      "p25": null,
+      "median": null,
+      "p75": null,
+      "max": null,
+      "iqr_ratio": null
+    },
+    "iqr_ratio": null,
+    "search_retries_used": 0,
+    "fx_conversions": [],
+    "demand_confidence": "High",
+    "pay_confidence": "Low",
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "36 employers actively hiring across 41 postings (39.0% posted in 7 days; 0.0% pay disclosure); competitive pay and crisp JD positioning matter."
+  },
+  "search_history": [
+    {
+      "signature": "in|data analyst|bangalore|30|1",
+      "query": {
+        "what": "Data Analyst",
+        "where": "Bangalore",
+        "max_days_old": 30,
+        "page": 1
+      },
+      "returned_count": 50,
+      "total_available": 196,
+      "status": "ok"
+    }
+  ]
+}

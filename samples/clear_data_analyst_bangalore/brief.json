@@ -1,0 +1,79 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Analysed 41 relevant postings for Mid-level Data Analyst (hybrid) in Bangalore (0 with verified employer-disclosed pay). The Bangalore market for Data Analysts demonstrates steady activity with a healthy mix of unique employers and recent postings. With zero salary disclosures across the board, recruiters must rely on competitive positioning to attract top talent.",
+  "insights": [
+    {
+      "title": "Market Demand & Employer Activity",
+      "category": "demand",
+      "finding": "n=41/41 relevant postings; 16/41 posted in last 7 days; 36 unique employers (top: Target (2), Cisco (2), Eurofins GSC IT DC (2)). Demand is stable and distributed across a diverse group of employers, indicating healthy market absorption without single-company dominance.",
+      "confidence": "High",
+      "sample_size": 41,
+      "denominator": 41,
+      "population_label": "relevant postings",
+      "evidence_summary": "n=41/41 relevant postings; 16/41 posted in last 7 days; 36 unique employers (top: Target (2), Cisco (2), Eurofins GSC IT DC (2))."
+    },
+    {
+      "title": "Employer Pay Disclosure Coverage",
+      "category": "compensation",
+      "finding": "n=0/41 relevant postings (0.0%) had verified employer-disclosed salaries; excluded 0 predicted, 4 unverifiable-period, and 37 salary-omitted postings. Pay transparency is currently absent, placing the onus on recruiters to offer market-aligned compensation proactively during initial outreach.",
+      "confidence": "Low",
+      "sample_size": 0,
+      "denominator": 41,
+      "population_label": "relevant postings",
+      "evidence_summary": "n=0/41 relevant postings (0.0%) had verified employer-disclosed salaries; excluded 0 predicted, 4 unverifiable-period, and 37 salary-omitted postings."
+    },
+    {
+      "title": "Verified Compensation Range (Annualized)",
+      "category": "compensation",
+      "finding": "n=0/0 employer-disclosed, period-verified postings in INR; compensation percentiles cannot be computed reliably. Because no salary data is disclosed, benchmarking must rely heavily on broader regional standards for technical analytical talent in Bangalore.",
+      "confidence": "Low",
+      "sample_size": 0,
+      "denominator": 0,
+      "population_label": "employer-disclosed, period-verified postings",
+      "evidence_summary": "n=0/0 employer-disclosed, period-verified postings in INR; compensation percentiles cannot be computed reliably."
+    },
+    {
+      "title": "Most Requested Skills",
+      "category": "skills",
+      "finding": "Top skill 'Business Intelligence' appears in n=6/41 relevant postings (14.6%); leaders: Business Intelligence (6/41), Data Modeling (4/41), SQL (3/41), Python (2/41), Artificial Intelligence (2/41). Core analytical competencies are centered around Business Intelligence, Data Modeling, and SQL, guiding targeted candidate screening.",
+      "confidence": "High",
+      "sample_size": 6,
+      "denominator": 41,
+      "population_label": "relevant postings",
+      "evidence_summary": "Top skill 'Business Intelligence' appears in n=6/41 relevant postings (14.6%); leaders: Business Intelligence (6/41), Data Modeling (4/41), SQL (3/41), Python (2/41), Artificial Intelligence (2/41)."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "Insufficient verified employer-disclosed data in INR",
+    "top_skills_to_lead": [
+      "Business Intelligence",
+      "Data Modeling",
+      "SQL",
+      "Python",
+      "Artificial Intelligence"
+    ],
+    "sourcing_strategy_note": "Leverage a mix of professional networks and programmatic job advertising targeting localized tech hubs, highlighting clear career progression and robust tech stacks to offset missing salary details."
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "36 employers actively hiring across 41 postings (39.0% posted in 7 days; 0.0% pay disclosure); competitive pay and crisp JD positioning matter.",
+  "run_notes": {
+    "seniority": "Mid-level",
+    "work_mode": "hybrid",
+    "questions_asked": [],
+    "answers_given": {},
+    "postings_fetched_raw": 50,
+    "postings_after_dedupe": 49,
+    "postings_analysed_relevant": 41,
+    "employer_disclosed_salary_count": 0,
+    "predicted_salary_count": 0,
+    "excluded_unverifiable_period_count": 4,
+    "no_salary_count": 37,
+    "search_retries_used": 0,
+    "total_api_calls": 1,
+    "assumptions": [],
+    "fx_conversions": [],
+    "api_errors": []
+  }
+}

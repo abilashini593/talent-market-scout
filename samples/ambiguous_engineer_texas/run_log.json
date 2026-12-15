@@ -1,0 +1,209 @@
+{
+  "scenario": "ambiguous_request",
+  "input": {
+    "role": "Engineer",
+    "location": "Texas"
+  },
+  "paused_for_clarification": true,
+  "questions_asked": [
+    "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+    "Which city or metro area in Texas would you like to target for this search?"
+  ],
+  "answers_given": {
+    "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?": "Backend Software Engineer (Python / Cloud)",
+    "Which city or metro area in Texas would you like to target for this search?": "Austin, TX (hybrid or on-site)"
+  },
+  "stats": {
+    "total_relevant_postings": 38,
+    "unique_employers": 31,
+    "top_employers": [
+      {
+        "company": "Oracle",
+        "count": 4,
+        "share_pct": 10.5
+      },
+      {
+        "company": "Emerson",
+        "count": 3,
+        "share_pct": 7.9
+      },
+      {
+        "company": "Tek Ninjas",
+        "count": 2,
+        "share_pct": 5.3
+      },
+      {
+        "company": "MongoDB",
+        "count": 2,
+        "share_pct": 5.3
+      },
+      {
+        "company": "Self Financial",
+        "count": 1,
+        "share_pct": 2.6
+      },
+      {
+        "company": "Base Power Company",
+        "count": 1,
+        "share_pct": 2.6
+      },
+      {
+        "company": "Info Way Solutions",
+        "count": 1,
+        "share_pct": 2.6
+      },
+      {
+        "company": "PETADATA",
+        "count": 1,
+        "share_pct": 2.6
+      }
+    ],
+    "top_employer_share": 0.1053,
+    "recency": {
+      "last_24h": 1,
+      "last_7d": 15,
+      "last_30d": 22,
+      "older_than_30d": 0,
+      "unknown": 0
+    },
+    "postings_7d": 16,
+    "recent_7d_share": 0.4211,
+    "top_skills": [
+      {
+        "skill": "Python",
+        "count": 20,
+        "share_pct": 52.6
+      },
+      {
+        "skill": "Cloud",
+        "count": 7,
+        "share_pct": 18.4
+      },
+      {
+        "skill": "Cloud Computing",
+        "count": 6,
+        "share_pct": 15.8
+      },
+      {
+        "skill": "AWS",
+        "count": 5,
+        "share_pct": 13.2
+      },
+      {
+        "skill": "AI",
+        "count": 4,
+        "share_pct": 10.5
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 3,
+        "share_pct": 7.9
+      },
+      {
+        "skill": "GCP",
+        "count": 3,
+        "share_pct": 7.9
+      },
+      {
+        "skill": "Machine Learning",
+        "count": 3,
+        "share_pct": 7.9
+      },
+      {
+        "skill": "Cloud Native",
+        "count": 3,
+        "share_pct": 7.9
+      },
+      {
+        "skill": "Snowflake",
+        "count": 2,
+        "share_pct": 5.3
+      },
+      {
+        "skill": "Data Warehousing",
+        "count": 2,
+        "share_pct": 5.3
+      },
+      {
+        "skill": "Azure",
+        "count": 2,
+        "share_pct": 5.3
+      }
+    ],
+    "top_skill_concentration": 0.5263,
+    "employer_disclosed_salary_count": 0,
+    "predicted_salary_count": 27,
+    "no_salary_count": 0,
+    "excluded_unverifiable_period_count": 11,
+    "excluded_fx_unavailable_count": 0,
+    "disclosure_rate_pct": 0.0,
+    "salary": {
+      "currency": "USD",
+      "period": "annual",
+      "disclosed_count": 0,
+      "min": null,
+      "p25": null,
+      "median": null,
+      "p75": null,
+      "max": null,
+      "iqr_ratio": null
+    },
+    "iqr_ratio": null,
+    "search_retries_used": 0,
+    "fx_conversions": [],
+    "demand_confidence": "High",
+    "pay_confidence": "Low",
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "31 employers actively hiring across 38 postings (42.1% posted in 7 days; 0.0% pay disclosure); competitive pay and crisp JD positioning matter."
+  },
+  "search_history": [
+    {
+      "signature": "us|backend software engineer|austin, tx|30|1",
+      "query": {
+        "what": "Backend Software Engineer",
+        "where": "Austin, TX",
+        "max_days_old": 30,
+        "page": 1
+      },
+      "returned_count": 13,
+      "total_available": 13,
+      "status": "ok"
+    },
+    {
+      "signature": "us|python developer|austin, tx|30|1",
+      "query": {
+        "what": "Python Developer",
+        "where": "Austin, TX",
+        "max_days_old": 30,
+        "page": 1
+      },
+      "returned_count": 50,
+      "total_available": 145,
+      "status": "ok"
+    },
+    {
+      "signature": "us|cloud software engineer|austin, tx|30|1",
+      "query": {
+        "what": "Cloud Software Engineer",
+        "where": "Austin, TX",
+        "max_days_old": 30,
+        "page": 1
+      },
+      "returned_count": 47,
+      "total_available": 47,
+      "status": "ok"
+    },
+    {
+      "signature": "us|python backend engineer|austin, tx|30|1",
+      "query": {
+        "what": "Python Backend Engineer",
+        "where": "Austin, TX",
+        "max_days_old": 30,
+        "page": 1
+      },
+      "returned_count": 1,
+      "total_available": 1,
+      "status": "ok"
+    }
+  ]
+}

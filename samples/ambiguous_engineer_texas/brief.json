@@ -1,0 +1,85 @@
+{
+  "role": "Backend Software Engineer (Python / Cloud)",
+  "location": "Austin, TX",
+  "summary": "Analysed 38 relevant postings for Backend Software Engineer (Python / Cloud) (Hybrid) in Austin, TX (0 with verified employer-disclosed pay). The Austin market for Python and Cloud backend engineers is highly competitive, driven by a diverse employer base led by Oracle and Emerson. With solid recent posting velocity, success hinges on sharp job descriptions and strategic candidate engagement.",
+  "insights": [
+    {
+      "title": "Market Demand & Employer Activity",
+      "category": "demand",
+      "finding": "n=38/38 relevant postings; 16/38 posted in last 7 days; 31 unique employers (top: Oracle (4), Emerson (3), Tek Ninjas (2)). Demand is concentrated across a healthy mix of tech and enterprise employers in Austin, indicating stable regional hiring velocity.",
+      "confidence": "High",
+      "sample_size": 38,
+      "denominator": 38,
+      "population_label": "relevant postings",
+      "evidence_summary": "n=38/38 relevant postings; 16/38 posted in last 7 days; 31 unique employers (top: Oracle (4), Emerson (3), Tek Ninjas (2))."
+    },
+    {
+      "title": "Employer Pay Disclosure Coverage",
+      "category": "compensation",
+      "finding": "n=0/38 relevant postings (0.0%) had verified employer-disclosed salaries; excluded 27 predicted, 11 unverifiable-period, and 0 salary-omitted postings. Zero direct employer pay disclosures mean market benchmarking relies heavily on predicted data, requiring recruiters to be transparent during initial outreach.",
+      "confidence": "Low",
+      "sample_size": 0,
+      "denominator": 38,
+      "population_label": "relevant postings",
+      "evidence_summary": "n=0/38 relevant postings (0.0%) had verified employer-disclosed salaries; excluded 27 predicted, 11 unverifiable-period, and 0 salary-omitted postings."
+    },
+    {
+      "title": "Verified Compensation Range (Annualized)",
+      "category": "compensation",
+      "finding": "n=0/0 employer-disclosed, period-verified postings in USD; compensation percentiles cannot be computed reliably. Exact verified ranges are limited due to zero employer disclosures, making competitive market rate analysis essential for conversion.",
+      "confidence": "Low",
+      "sample_size": 0,
+      "denominator": 0,
+      "population_label": "employer-disclosed, period-verified postings",
+      "evidence_summary": "n=0/0 employer-disclosed, period-verified postings in USD; compensation percentiles cannot be computed reliably."
+    },
+    {
+      "title": "Most Requested Skills",
+      "category": "skills",
+      "finding": "Top skill 'Python' appears in n=20/38 relevant postings (52.6%); leaders: Python (20/38), Cloud (7/38), Cloud Computing (6/38), AWS (5/38), AI (4/38). Python and broader cloud computing capabilities like AWS and Kubernetes dominate the technical requirements, steering the core evaluation criteria.",
+      "confidence": "High",
+      "sample_size": 20,
+      "denominator": 38,
+      "population_label": "relevant postings",
+      "evidence_summary": "Top skill 'Python' appears in n=20/38 relevant postings (52.6%); leaders: Python (20/38), Cloud (7/38), Cloud Computing (6/38), AWS (5/38), AI (4/38)."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Software Engineer (Python / Cloud)",
+    "salary_band": "Insufficient verified employer-disclosed data in USD",
+    "top_skills_to_lead": [
+      "Python",
+      "Cloud",
+      "Cloud Computing",
+      "AWS",
+      "AI"
+    ],
+    "sourcing_strategy_note": "Target active Python developers with proven AWS and containerization expertise in the Austin tech hub, prioritizing speed to engage fast-moving candidates."
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "31 employers actively hiring across 38 postings (42.1% posted in 7 days; 0.0% pay disclosure); competitive pay and crisp JD positioning matter.",
+  "run_notes": {
+    "seniority": null,
+    "work_mode": "Hybrid",
+    "questions_asked": [
+      "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+      "Which city or metro area in Texas would you like to target for this search?"
+    ],
+    "answers_given": {
+      "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?": "Backend Software Engineer (Python / Cloud)",
+      "Which city or metro area in Texas would you like to target for this search?": "Austin, TX (hybrid or on-site)"
+    },
+    "postings_fetched_raw": 111,
+    "postings_after_dedupe": 108,
+    "postings_analysed_relevant": 38,
+    "employer_disclosed_salary_count": 0,
+    "predicted_salary_count": 27,
+    "excluded_unverifiable_period_count": 11,
+    "no_salary_count": 0,
+    "search_retries_used": 0,
+    "total_api_calls": 4,
+    "assumptions": [],
+    "fx_conversions": [],
+    "api_errors": []
+  }
+}
